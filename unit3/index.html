@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Poster</title>
+  <link="https://youtu.be/NHk7scrb_9I?si=5MtzzIRZxoI46DTz" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: black;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+    }
+    .hero-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px;
+      min-height: 100vh;
+    }
+    .poster-card {
+      flex: 1 1 200px;
+      max-width: 250px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .poster-card:hover {
+      transform: scale(1.05);
+    }
+
+    .poster {
+      width: 200px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+    }
+    .poster-card h2 {
+      font-size: 1.1rem;
+      margin: 10px 0 5px 0;
+    }
+
+    .poster-card p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero-section">
+    <div class="poster-card">
+      <img class="poster" src="image.png" width="200">
+      <h2>Dhurandhar The Revenge</h2>
+      <p>⭐ 9.0 | Sci-Fi, Thriller</p>
+    </div>
+
+    <div class="poster-card">
+      <img class="poster" src="image copy.png" alt="Toxic poster">
+      <h2>Toxic</h2>
+      <p>⭐ 8.6 | Action/Adventure, Action</p>
+    </div>
+
+    <div class="poster-card">
+      <img class="poster" src="image copy 2.png" alt="Ustaad poster">
+      <h2>Ustaad</h2>
+      <p>⭐ 8.7 | Action, Crime</p>
+    </div>
+
+    <div class="poster-card">
+      <img class="poster" src="image copy 3.png" alt="Dhurandhar">
+      <h2>Dhurandhar</h2>
+      <p>⭐ 9.0 | Spy, Thriller</p>
+    </div>
+
+    <div class="poster-card">
+      <img class="poster" src="image copy 4.png" alt="Little Hearts">
+      <h2>Little Hearts</h2>
+      <p>⭐ 8.7 | Love, Romantic</p>
+    </div>
+  </div>
+</body>
+</html>

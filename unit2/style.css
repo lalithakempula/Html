@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #0a3a65, #08284a);
+}
+.id-card {
+    width: 340px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+    position: relative; 
+    overflow: hidden;
+}
+.card-header {
+    background: linear-gradient(180deg, #08284a, #0a3a65);
+    padding: 28px 0 100px; 
+    text-align: center;
+    color: white;
+}
+.card-header p {
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: 600;
+}
+.logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+.photo-wrap {
+    position: absolute;
+    top: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+.photo {
+    width: 150px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit:contain;
+}
+.card-body {
+    padding: 90px 24px 20px; 
+    text-align: center;
+}
+.student-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0b2742;
+    margin-bottom: 6px;
+}
+.college {
+    font-size: 14px;
+    color: #334155;
+}
+.divider {
+    width: 80%;
+    margin: 14px auto;
+    border-top: 1px solid #e6e9ee;
+}
+.details p {
+    font-size: 13px;
+    color: #344154;
+    margin-bottom: 8px;
+}
+.id-line {
+    display: inline-block;
+    background: #07294b;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.id-label {
+    margin-right: 6px;
+    opacity: 0.9;
+    font-weight: 600;
+}
+.barcode {
+    width: 60%;
+    height: 32px;
+    margin: 18px auto 8px;
+    background-image: repeating-linear-gradient(
+        90deg,
+        #0b2742 0 4px,
+        #fff 4px 8px
+    );
+}
+.card-footer {
+    background: #f9fafb;
+    padding: 10px 18px;
+    text-align: center;
+    border-top: 1px solid #e6e9ee;
+}
+.footer-text {
+    font-size: 12px;
+    color: #334155;
+}

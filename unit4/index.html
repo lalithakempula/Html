@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Photo Gallery</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f3ef;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgb(215, 168, 127);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      font-size: 2rem;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1rem;
+      width: 90%;
+      max-width: 1200px;
+      margin: 2rem auto;
+    }
+    .container div {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    .container div:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    }
+    .container img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .container h2 {
+      text-align: center;
+      padding: 0.5rem;
+      font-weight: bold;
+      background-color: #f8f3ef;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: rgb(215, 168, 127);
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Photo Gallery</h1>
+  </header>
+  <main>
+    <div class="container">
+      <div>
+        <img src="image.png" alt="Photo 1">
+        <h2>Beach Sunset</h2>
+      </div>
+      <div>
+        <img src="image copy.png" alt="Photo 2">
+        <h2>Hiking</h2>
+      </div>
+      <div>
+        <img src="image copy 2.png" alt="Photo 3">
+        <h2>Hyderabad</h2>
+      </div>
+      <div>
+        <img src="image copy 3.png" alt="Photo 4">
+        <h2>Nature</h2>
+      </div>
+      <div>
+        <img src="image copy 4.png" alt="Photo 5">
+        <h2>Concert</h2>
+      </div>
+      <div>
+        <img src="image copy 8.png" alt="Photo 6">
+        <h2>goldy</h2>
+      </div>
+      <div>
+        <img src="image copy 6.png" alt="Photo 7">
+        <h2>River rafting</h2>
+      </div>
+      <div>
+        <img src="image copy 7.png" alt="Photo 8">
+        <h2>Diwali</h2>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p> 2026 My Gallery</p>
+  </footer>
+</body>
+</html>
